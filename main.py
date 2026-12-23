@@ -23,3 +23,5 @@ if __name__ == "__main__":
     main()
 
 # Revision 2026-12-23: rechecked grams sum to 100 g and the patch-test warning is present.
+
+# Revision 2026-12-23 pm: re-ran it in the afternoon sweep; grams and patch test rechecked.
