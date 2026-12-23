@@ -21,3 +21,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-23: rechecked grams sum to 100 g and the patch-test warning is present.
